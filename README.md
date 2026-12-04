@@ -41,8 +41,8 @@ ATM-Simulation-System/
 ├── docs/
 │   ├── Test-Cases.md
 │   └── UML-Class-Diagram.md
-├── screenshots/
-│   └── README.txt
+├
+│  
 ├── .gitignore
 └── README.md
 ```
