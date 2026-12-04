@@ -25,12 +25,6 @@ The ATM Simulation System allows users to log in using an account number and PIN
 - **Abstraction** – Define common account behavior through an abstract class.
 - **Exception Handling** – Manage errors during ATM transactions.
 
-## Technologies Used
-
-- Java
-- Java Development Kit (JDK)
-- Command Prompt or Terminal
-- Visual Studio Code or another Java-compatible IDE
 
 ## Project Structure
 
